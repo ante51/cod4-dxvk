@@ -4,13 +4,12 @@ Visual overhaul and Linux optimization setup for **Call of Duty 4: Modern Warfar
 
 ## Showcase
 
-| Crew Expendable | The Bog |
-| :---: | :---: |
-| ![Crew Expendable](screenshots/crew_expendable.png) | ![The Bog](screenshots/the_bog.png) |
-
-| Blackout | Shock and Awe |
-| :---: | :---: |
-| ![Blackout](screenshots/blackout.png) | ![Shock and Awe](screenshots/shock_and_awe.png) |
+| Mission | Before (Vanilla 2007) | After (Linux Remaster) |
+| :--- | :---: | :---: |
+| **Crew Expendable** | ![Crew Expendable Before](screenshots/crew_expendable_before.png) | ![Crew Expendable After](screenshots/crew_expendable.png) |
+| **The Bog** | ![The Bog Before](screenshots/the_bog_before.png) | ![The Bog After](screenshots/the_bog.png) |
+| **Blackout** | ![Blackout Before](screenshots/blackout_before.png) | ![Blackout After](screenshots/blackout.png) |
+| **Shock and Awe** | ![Shock and Awe Before](screenshots/shock_and_awe_before.png) | ![Shock and Awe After](screenshots/shock_and_awe.png) |
 
 ## What's Included
 
